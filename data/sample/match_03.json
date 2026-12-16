@@ -1,0 +1,9122 @@
+{
+  "match_id": 2058017,
+  "kickoff_utc": "2018-07-15 15:00:00",
+  "competition_id": 28,
+  "competition": "World Cup",
+  "season_id": 10078,
+  "venue": "Olimpiyskiy stadion Luzhniki",
+  "referee_id": 378051,
+  "duration": "Regular",
+  "away": {
+    "id": 9598,
+    "name": "Croatia",
+    "goals": 2,
+    "shootout": null
+  },
+  "home": {
+    "id": 4418,
+    "name": "France",
+    "goals": 4,
+    "shootout": null
+  },
+  "source_winner": 4418,
+  "players": [
+    {
+      "team_id": 4418,
+      "player_id": 3276,
+      "name": "A. Rami"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 3309,
+      "name": "R. Varane"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 3682,
+      "name": "A. Griezmann"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 7936,
+      "name": "P. Pogba"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 8200,
+      "name": "S. N'Zonzi"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25381,
+      "name": "H. Lloris"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25397,
+      "name": "S. Umtiti"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25418,
+      "name": "A. Ar\\u00e9ola"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25437,
+      "name": "B. Matuidi"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25552,
+      "name": "S. Mandanda"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 25770,
+      "name": "F. Thauvin"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 26010,
+      "name": "O. Giroud"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 26136,
+      "name": "B. Mendy"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 26196,
+      "name": "D. Sidib\\u00e9"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 28115,
+      "name": "N. Fekir"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 28922,
+      "name": "T. Lemar"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 31528,
+      "name": "N. Kant\\u00e9"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 209091,
+      "name": "C. Tolisso"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 231138,
+      "name": "P. Kimpembe"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 279545,
+      "name": "L. Hern\\u00e1ndez"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 286390,
+      "name": "O. Demb\\u00e9l\\u00e9"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 340646,
+      "name": "B. Pavard"
+    },
+    {
+      "team_id": 4418,
+      "player_id": 353833,
+      "name": "K. Mbapp\\u00e9"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 3476,
+      "name": "I. Rakiti\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 8287,
+      "name": "L. Modri\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 14771,
+      "name": "V. \\u0106orluka"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 14812,
+      "name": "I. Peri\\u0161i\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 14943,
+      "name": "M. Mand\\u017euki\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 25393,
+      "name": "D. Lovren"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69353,
+      "name": "L. Kalini\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69396,
+      "name": "D. Vida"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69400,
+      "name": "M. Badelj"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69404,
+      "name": "M. Kova\\u010di\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69409,
+      "name": "\\u0160. Vrsaljko"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69411,
+      "name": "A. Kramari\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69616,
+      "name": "A. Rebi\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69964,
+      "name": "J. Pivari\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 69968,
+      "name": "M. Brozovi\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 105361,
+      "name": "I. Strini\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 135747,
+      "name": "D. Suba\\u0161i\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 135784,
+      "name": "D. Livakovi\\u0107"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 135810,
+      "name": "M. Pjaca"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 212604,
+      "name": "T. Jedvaj"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 230626,
+      "name": "D. \\u0106aleta-Car"
+    },
+    {
+      "team_id": 9598,
+      "player_id": 231713,
+      "name": "F. Bradari\\u0107"
+    }
+  ],
+  "events": [
+    {
+      "id": 263883964,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 12.658968999999956,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 11,
+      "y": 65,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263883951,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 44.499431999999956,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 42,
+      "y": 84,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263883950,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 46.62372400000004,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 28,
+      "y": 67,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263883987,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 47.200886999999966,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 70,
+      "y": 26,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263883954,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 57.73605199999997,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 41,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263883956,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 60.78115100000002,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 47,
+      "y": 80,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263883991,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 61.984916999999996,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 43,
+      "y": 14,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263883961,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 73.46959100000004,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 44,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884020,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 84.83959500000003,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 81,
+      "y": 68,
+      "tags": []
+    },
+    {
+      "id": 263883984,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 113.77120400000001,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 41,
+      "y": 83,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263883989,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 118.69617600000004,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 70,
+      "y": 87,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884007,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 131.60912800000006,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 28,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884012,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 133.12951499999997,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 33,
+      "y": 7,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884014,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 135.615899,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 57,
+      "y": 17,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263883994,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 139.27883999999995,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 29,
+      "y": 36,
+      "tags": []
+    },
+    {
+      "id": 263884064,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 143.020309,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 65,
+      "y": 94,
+      "tags": []
+    },
+    {
+      "id": 263884001,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 165.53969700000005,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 68,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884021,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 168.47817299999997,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 57,
+      "y": 15,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884011,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 175.94210899999996,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 1,
+      "y": 80,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884025,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 197.555472,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 88,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884029,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 199.80954899999995,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 95,
+      "y": 24,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884017,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 202.08989499999996,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 14,
+      "y": 82,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884030,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 210.371808,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 55,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884042,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 233.75309400000003,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 42,
+      "y": 29,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884023,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 239.389232,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 21,
+      "y": 4,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884046,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 242.11475299999995,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 97,
+      "y": 96,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884049,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 244.29010900000003,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 97,
+      "y": 90,
+      "tags": [
+        402,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884028,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 245.55839300000002,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 9,
+      "y": 43,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884052,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 253.73694999999998,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 87,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884044,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 266.71544300000005,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 9,
+      "y": 12,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884038,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 268.705023,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 45,
+      "y": 22,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885679,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 268.705023,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 55,
+      "y": 78,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884070,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 286.35476600000004,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 31,
+      "y": 92,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884073,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 288.725685,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 73,
+      "y": 88,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884077,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 298.284986,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 88,
+      "y": 91,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884055,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 316.647116,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884059,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 324.46583499999997,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 24,
+      "y": 26,
+      "tags": []
+    },
+    {
+      "id": 263884144,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 331.06293900000003,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 60,
+      "y": 96,
+      "tags": []
+    },
+    {
+      "id": 263884066,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 347.5624889999999,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 33,
+      "y": 11,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884080,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 367.5705109999999,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 45,
+      "y": 3,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884084,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 381.56851099999994,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 28,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884083,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 385.2108330000001,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 67,
+      "y": 16,
+      "tags": []
+    },
+    {
+      "id": 263884086,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 395.71639200000004,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 32,
+      "y": 89,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884096,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 411.081692,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 37,
+      "y": 23,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884099,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 415.8167000000001,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 68,
+      "y": 7,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884101,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 438.28299300000003,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 83,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884104,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 441.0089579999999,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 98,
+      "y": 9,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884105,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 443.75560399999995,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 96,
+      "y": 28,
+      "tags": [
+        401,
+        2101,
+        1802
+      ]
+    },
+    {
+      "id": 263884103,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 446.073676,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 2,
+      "y": 74,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884108,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "1H",
+      "seconds": 482.934608,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 100,
+      "y": 0,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884109,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 485.2772749999999,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 4,
+      "y": 52,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884116,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 490.16455900000005,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 17,
+      "y": 5,
+      "tags": []
+    },
+    {
+      "id": 263884111,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 490.56067299999995,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 81,
+      "y": 94,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884113,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 493.398692,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 83,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884119,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 498.50835600000005,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 85,
+      "y": 95,
+      "tags": [
+        402,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884114,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 500.487343,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 9,
+      "y": 56,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884218,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 500.487343,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 91,
+      "y": 44,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884121,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 503.601848,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 73,
+      "y": 69,
+      "tags": []
+    },
+    {
+      "id": 263884227,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 507.2504180000001,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 70,
+      "y": 63,
+      "tags": []
+    },
+    {
+      "id": 263884123,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 530.910073,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 26,
+      "y": 36,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884122,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 534.061807,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 75,
+      "y": 50,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884230,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 534.061807,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 25,
+      "y": 50,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884125,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 536.4013809999999,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 27,
+      "y": 47,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884127,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "1H",
+      "seconds": 545.7736769999999,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 9,
+      "y": 43,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884131,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 553.8779340000001,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 14,
+      "y": 87,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884135,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 566.35049,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 34,
+      "y": 91,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884139,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "1H",
+      "seconds": 575.2996760000001,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 8,
+      "y": 31,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884150,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 594.7158320000001,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 86,
+      "y": 25,
+      "tags": [
+        401,
+        1802
+      ]
+    },
+    {
+      "id": 263884147,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 596.496058,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 12,
+      "y": 40,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884152,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 605.1410860000001,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 48,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884157,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 613.297069,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 50,
+      "y": 16,
+      "tags": []
+    },
+    {
+      "id": 263884172,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 644.6068270000001,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 48,
+      "y": 32,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884173,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 647.531248,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 63,
+      "y": 21,
+      "tags": [
+        302,
+        901,
+        1801
+      ]
+    },
+    {
+      "id": 263884176,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 650.8032700000001,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 91,
+      "y": 31,
+      "tags": [
+        201
+      ]
+    },
+    {
+      "id": 263884174,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 678.412497,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884181,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 685.5811080000001,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 63,
+      "y": 31,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884183,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 687.222299,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 66,
+      "y": 5,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884187,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 705.212374,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 79,
+      "y": 0,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884194,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 729.841748,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 12,
+      "y": 38,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884315,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 733.1323600000001,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 65,
+      "y": 19,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884359,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 733.1323600000001,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 35,
+      "y": 81,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884195,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 734.9415180000001,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 54,
+      "y": 60,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884206,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 752.547278,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 63,
+      "y": 96,
+      "tags": []
+    },
+    {
+      "id": 263884207,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 754.3282610000001,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 60,
+      "y": 90,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884201,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 754.337781,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 40,
+      "y": 14,
+      "tags": []
+    },
+    {
+      "id": 263884208,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 762.1843779999999,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 52,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884211,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 765.226568,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 30,
+      "y": 33,
+      "tags": []
+    },
+    {
+      "id": 263884214,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 771.108583,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 33,
+      "y": 30,
+      "tags": [
+        901,
+        1801
+      ]
+    },
+    {
+      "id": 263884213,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 772.750832,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 81,
+      "y": 60,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884215,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 785.937443,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": []
+    },
+    {
+      "id": 263884228,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 851.8201779999999,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884231,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 856.9301,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 33,
+      "y": 38,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884401,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 858.263751,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 53,
+      "y": 27,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885682,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 858.263751,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 47,
+      "y": 73,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885681,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 858.4607209999999,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 45,
+      "y": 65,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885683,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 858.4607209999999,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 55,
+      "y": 35,
+      "tags": [
+        1901,
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884232,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 860.09043,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 41,
+      "y": 30,
+      "tags": [
+        1901,
+        1801
+      ]
+    },
+    {
+      "id": 263884233,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 861.3719369999999,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 65,
+      "y": 16,
+      "tags": [
+        1901,
+        1801
+      ]
+    },
+    {
+      "id": 263884234,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 864.787853,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 92,
+      "y": 25,
+      "tags": [
+        1901,
+        401,
+        1802
+      ]
+    },
+    {
+      "id": 263884229,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 866.044543,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 10,
+      "y": 61,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884236,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 887.054134,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 85,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884254,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 956.591248,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 44,
+      "y": 81,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884256,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 956.7260249999999,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 57,
+      "y": 10,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884262,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 968.2520159999999,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 36,
+      "y": 23,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884259,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 971.130122,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 20,
+      "y": 36,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884263,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 973.0524559999999,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 72,
+      "y": 64,
+      "tags": []
+    },
+    {
+      "id": 263884267,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 991.7986000000001,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 62,
+      "y": 6,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884367,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 994.1280469999999,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 82,
+      "y": 55,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885686,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 994.1280469999999,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 18,
+      "y": 45,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884369,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 995.965631,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 77,
+      "y": 60,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885687,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 995.965631,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 23,
+      "y": 40,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884270,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 1002.382529,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 96,
+      "y": 72,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884268,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1002.4771840000001,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 9,
+      "y": 30,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884269,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 1004.1482020000001,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 5,
+      "y": 47,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884378,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1004.7716519999999,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 87,
+      "y": 79,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884451,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1004.7716519999999,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 13,
+      "y": 21,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884463,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 1018.462964,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 23,
+      "y": 34,
+      "tags": []
+    },
+    {
+      "id": 263884273,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "1H",
+      "seconds": 1077.449114,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 74,
+      "y": 68,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884274,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 1078.7608,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 11,
+      "y": 61,
+      "tags": [
+        102,
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885739,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "1H",
+      "seconds": 1080.021191,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        101,
+        1802
+      ]
+    },
+    {
+      "id": 263884286,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1178.045145,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 36,
+      "y": 77,
+      "tags": []
+    },
+    {
+      "id": 263884288,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 1183.34596,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 69,
+      "y": 97,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884291,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 1191.743721,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 68,
+      "y": 91,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884403,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 1195.071037,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 26,
+      "y": 10,
+      "tags": []
+    },
+    {
+      "id": 263884297,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "1H",
+      "seconds": 1252.022675,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 79,
+      "y": 91,
+      "tags": [
+        302,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884285,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1252.863026,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 10,
+      "y": 32,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884295,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 1254.534318,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 86,
+      "y": 65,
+      "tags": [
+        403,
+        201,
+        1215,
+        1802
+      ]
+    },
+    {
+      "id": 263884289,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 1279.338264,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884290,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1284.17294,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 67,
+      "y": 38,
+      "tags": []
+    },
+    {
+      "id": 263884292,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1307.903487,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 78,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884294,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 1314.810062,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 27,
+      "y": 23,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884302,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1319.151778,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 30,
+      "y": 94,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884296,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1319.508006,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 60,
+      "y": 8,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884298,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1323.335264,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 72,
+      "y": 16,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884417,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Hand foul",
+      "period": "1H",
+      "seconds": 1325.771972,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 71,
+      "y": 27,
+      "tags": []
+    },
+    {
+      "id": 263884305,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 1327.369527,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 22,
+      "y": 79,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884301,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 1345.413338,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 48,
+      "y": 37,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884304,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1347.572609,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 76,
+      "y": 68,
+      "tags": []
+    },
+    {
+      "id": 263884313,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 1351.801784,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 31,
+      "y": 20,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884435,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 1361.85564,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 29,
+      "y": 92,
+      "tags": []
+    },
+    {
+      "id": 263884317,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "1H",
+      "seconds": 1399.1219740000001,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 69,
+      "y": 11,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884312,
+      "type_id": 4,
+      "type_name": "Goalkeeper leaving line",
+      "detail": "Goalkeeper leaving line",
+      "period": "1H",
+      "seconds": 1400.688137,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884321,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1403.4436580000001,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 69,
+      "y": 67,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884316,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1409.2836699999998,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 35,
+      "y": 22,
+      "tags": []
+    },
+    {
+      "id": 263884326,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 1414.985326,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 88,
+      "y": 89,
+      "tags": [
+        402,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884329,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 1417.780941,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 86,
+      "y": 33,
+      "tags": [
+        401,
+        1216,
+        1802
+      ]
+    },
+    {
+      "id": 263884320,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 1450.042785,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884338,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1454.4370709999998,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 34,
+      "y": 42,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884340,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1456.61796,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 41,
+      "y": 72,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884345,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 1463.467506,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 11,
+      "y": 93,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884328,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1465.1171709999999,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 95,
+      "y": 4,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884348,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1491.5721319999998,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 23,
+      "y": 100,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884332,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1493.830509,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 64,
+      "y": 9,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884339,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 1501.306752,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 59,
+      "y": 92,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884352,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1506.848227,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 26,
+      "y": 37,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884355,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1511.285598,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 27,
+      "y": 87,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884346,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1514.992703,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 33,
+      "y": 18,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884347,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1517.052463,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 67,
+      "y": 14,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884357,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1517.13805,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 38,
+      "y": 80,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884454,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1518.672493,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 68,
+      "y": 20,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884546,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1518.672493,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 32,
+      "y": 80,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884366,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1540.699157,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 70,
+      "y": 91,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884362,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1540.9155879999998,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 28,
+      "y": 7,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884365,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1559.964868,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 31,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884374,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1588.8931349999998,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 38,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884375,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1590.089723,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 65,
+      "y": 10,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884383,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 1590.688822,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 35,
+      "y": 86,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884385,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1600.9023280000001,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 63,
+      "y": 81,
+      "tags": []
+    },
+    {
+      "id": 263884387,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 1607.4181629999998,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 11,
+      "y": 17,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884389,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1610.4787419999998,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 42,
+      "y": 27,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884390,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 1613.6205909999999,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 54,
+      "y": 68,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884475,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 1618.2744160000002,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 33,
+      "y": 56,
+      "tags": [
+        1702
+      ]
+    },
+    {
+      "id": 263884392,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "1H",
+      "seconds": 1667.3899390000001,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 66,
+      "y": 40,
+      "tags": [
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884395,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1671.7153050000002,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 88,
+      "y": 57,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884482,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1671.775232,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 11,
+      "y": 39,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884595,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1671.775232,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 89,
+      "y": 61,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884484,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1673.01622,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 11,
+      "y": 45,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884597,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1673.01622,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 89,
+      "y": 55,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884397,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 1676.030001,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 87,
+      "y": 42,
+      "tags": [
+        101,
+        401,
+        201,
+        1206,
+        1801
+      ]
+    },
+    {
+      "id": 263884394,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "1H",
+      "seconds": 1678.848939,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": [
+        101,
+        1206,
+        1802
+      ]
+    },
+    {
+      "id": 263884407,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1760.012326,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 80,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884411,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1779.2151869999998,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 93,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885699,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1781.3405550000002,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 91,
+      "y": 73,
+      "tags": []
+    },
+    {
+      "id": 263885703,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 1782.052565,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 10,
+      "y": 36,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884416,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1791.931833,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 14,
+      "y": 54,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884418,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1794.5236380000001,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 64,
+      "y": 92,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884496,
+      "type_id": 6,
+      "type_name": "Offside",
+      "detail": "",
+      "period": "1H",
+      "seconds": 1798.3415009999999,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 70,
+      "y": 70,
+      "tags": []
+    },
+    {
+      "id": 263884429,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1841.193472,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 23,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884432,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1843.4012870000001,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 32,
+      "y": 10,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884464,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1871.8866039999998,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 47,
+      "y": 59,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884442,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1895.448524,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 18,
+      "y": 0,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884466,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1896.854945,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 72,
+      "y": 97,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884467,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 1898.5757400000002,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 80,
+      "y": 77,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885705,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1900.2956760000002,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 68,
+      "y": 97,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885706,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1900.2956760000002,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 32,
+      "y": 3,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884444,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1911.9789959999998,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 27,
+      "y": 0,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884473,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 1913.2789910000001,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 62,
+      "y": 93,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884479,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 1924.418149,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 11,
+      "y": 69,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884515,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1927.5048219999999,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 41,
+      "y": 5,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884667,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1927.5048219999999,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 59,
+      "y": 95,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884480,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 1937.2550419999998,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 55,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884489,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1950.1647400000002,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 54,
+      "y": 89,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885728,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1951.546292,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 26,
+      "y": 28,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885736,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 1951.546292,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 74,
+      "y": 72,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884491,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 1956.9864189999998,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 92,
+      "y": 87,
+      "tags": [
+        401,
+        1802
+      ]
+    },
+    {
+      "id": 263884458,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 1962.5443890000001,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 13,
+      "y": 44,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884493,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 1966.807515,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 30,
+      "y": 31,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884471,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "1H",
+      "seconds": 2017.994572,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884477,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2019.6315989999998,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 96,
+      "y": 58,
+      "tags": [
+        201,
+        1302
+      ]
+    },
+    {
+      "id": 263884495,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2019.879223,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 7,
+      "y": 44,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885659,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Hand foul",
+      "period": "1H",
+      "seconds": 2021.0550990000002,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 3,
+      "y": 44,
+      "tags": []
+    },
+    {
+      "id": 263884513,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Penalty",
+      "period": "1H",
+      "seconds": 2278.895744,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 89,
+      "y": 49,
+      "tags": [
+        101,
+        401,
+        1205,
+        1801
+      ]
+    },
+    {
+      "id": 263884514,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "1H",
+      "seconds": 2280.370171,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        101,
+        1205,
+        1802
+      ]
+    },
+    {
+      "id": 263884530,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 2365.591136,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 93,
+      "y": 11,
+      "tags": [
+        401,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884537,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 2367.684614,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 90,
+      "y": 51,
+      "tags": [
+        401,
+        2101,
+        201,
+        1802
+      ]
+    },
+    {
+      "id": 263884540,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2368.876525,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 92,
+      "y": 55,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884618,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2369.343146,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 9,
+      "y": 43,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884619,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 2384.596715,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 12,
+      "y": 61,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884539,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2387.419085,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 64,
+      "y": 68,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884685,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2387.419085,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 36,
+      "y": 32,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884622,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2388.688788,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 64,
+      "y": 90,
+      "tags": []
+    },
+    {
+      "id": 263884624,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 2395.941424,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 98,
+      "y": 93,
+      "tags": [
+        402,
+        1802
+      ]
+    },
+    {
+      "id": 263884545,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2399.605058,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 12,
+      "y": 33,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884552,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 2407.431824,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 37,
+      "y": 6,
+      "tags": [
+        1702
+      ]
+    },
+    {
+      "id": 263884575,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 2471.012689,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 73,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884642,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "1H",
+      "seconds": 2488.44189,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 24,
+      "y": 0,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884581,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "1H",
+      "seconds": 2495.404317,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 65,
+      "y": 64,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884591,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2524.326702,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 42,
+      "y": 81,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884593,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 2528.358453,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 27,
+      "y": 15,
+      "tags": []
+    },
+    {
+      "id": 263884594,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "1H",
+      "seconds": 2566.822572,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 69,
+      "y": 85,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884658,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2568.628929,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 10,
+      "y": 56,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884598,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2569.220761,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 5,
+      "y": 60,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884699,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2569.220761,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 95,
+      "y": 40,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884596,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 2569.492567,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 92,
+      "y": 35,
+      "tags": [
+        403,
+        2101,
+        201,
+        1802
+      ]
+    },
+    {
+      "id": 263884660,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2571.049292,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 8,
+      "y": 57,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884662,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 2571.750629,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 4,
+      "y": 61,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884600,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 2572.382882,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 91,
+      "y": 31,
+      "tags": [
+        402,
+        2101,
+        1802
+      ]
+    },
+    {
+      "id": 263884663,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2574.446266,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 10,
+      "y": 59,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884601,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "1H",
+      "seconds": 2601.786339,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 100,
+      "y": 0,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884665,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 2603.952508,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 9,
+      "y": 52,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884602,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "1H",
+      "seconds": 2616.42849,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 100,
+      "y": 0,
+      "tags": [
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884666,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2617.671799,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 9,
+      "y": 60,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884668,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2618.294219,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 9,
+      "y": 61,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884670,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "1H",
+      "seconds": 2620.516902,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 7,
+      "y": 56,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884606,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2625.073391,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 53,
+      "y": 53,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884608,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "1H",
+      "seconds": 2628.642982,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 86,
+      "y": 5,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884617,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "1H",
+      "seconds": 2718.167027,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 100,
+      "y": 0,
+      "tags": [
+        302,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884614,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2719.604055,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 8,
+      "y": 50,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884707,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2719.604055,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 92,
+      "y": 50,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884613,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "1H",
+      "seconds": 2719.769538,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 93,
+      "y": 48,
+      "tags": [
+        403,
+        201,
+        1210,
+        1802
+      ]
+    },
+    {
+      "id": 263884673,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 2759.118566,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884621,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2762.134633,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 56,
+      "y": 53,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884709,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "1H",
+      "seconds": 2762.134633,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 44,
+      "y": 47,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884629,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2780.231509,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 38,
+      "y": 23,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884631,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 2781.953318,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 75,
+      "y": 70,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884679,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "1H",
+      "seconds": 2798.433687,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 13,
+      "y": 39,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884637,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2816.897382,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 25,
+      "y": 38,
+      "tags": []
+    },
+    {
+      "id": 263884640,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2826.19554,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 26,
+      "y": 91,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884682,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "1H",
+      "seconds": 2830.339508,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 60,
+      "y": 18,
+      "tags": []
+    },
+    {
+      "id": 263884683,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "1H",
+      "seconds": 2833.025775,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 68,
+      "y": 34,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884649,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "1H",
+      "seconds": 2842.951295,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": []
+    },
+    {
+      "id": 263884652,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "1H",
+      "seconds": 2847.612466,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 32,
+      "y": 74,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884646,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 2851.527029,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 41,
+      "y": 14,
+      "tags": []
+    },
+    {
+      "id": 263884653,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 2858.015198,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 60,
+      "y": 73,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884655,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "1H",
+      "seconds": 2862.955799,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 81,
+      "y": 96,
+      "tags": [
+        402,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884727,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "1H",
+      "seconds": 2874.088816,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 78,
+      "y": 5,
+      "tags": []
+    },
+    {
+      "id": 263884688,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "1H",
+      "seconds": 2905.875147,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 27,
+      "y": 94,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884729,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 4.9359699999999975,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 23,
+      "y": 59,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884737,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 10.366137999999864,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 70,
+      "y": 93,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884774,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 10.366137999999864,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 30,
+      "y": 7,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884739,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 12.321757000000161,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 28,
+      "y": 5,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884730,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 14.182491000000027,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 59,
+      "y": 95,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884785,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 18.651788000000124,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 43,
+      "y": 21,
+      "tags": []
+    },
+    {
+      "id": 263884733,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 29.965635999999904,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 58,
+      "y": 88,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884734,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 33.58971599999995,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 44,
+      "y": 42,
+      "tags": []
+    },
+    {
+      "id": 263884738,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 35.559302000000116,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 69,
+      "y": 51,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884749,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 41.397531999999956,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 58,
+      "y": 38,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884754,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 47.12263600000006,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 87,
+      "y": 85,
+      "tags": [
+        402,
+        1802
+      ]
+    },
+    {
+      "id": 263884742,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "2H",
+      "seconds": 49.85165000000006,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 6,
+      "y": 53,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884757,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 63.53785999999991,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 41,
+      "y": 98,
+      "tags": [
+        901,
+        1801
+      ]
+    },
+    {
+      "id": 263884759,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 70.34117400000014,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 76,
+      "y": 61,
+      "tags": [
+        401,
+        201,
+        1203,
+        1801
+      ]
+    },
+    {
+      "id": 263884761,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Save attempt",
+      "period": "2H",
+      "seconds": 71.82899799999996,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        1203,
+        1801
+      ]
+    },
+    {
+      "id": 263884779,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 101.64978400000018,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 63,
+      "y": 65,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884789,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 116.91347399999995,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 47,
+      "y": 23,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884772,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 119.76356200000009,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 32,
+      "y": 88,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884794,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 121.29979700000013,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 73,
+      "y": 22,
+      "tags": [
+        302,
+        901,
+        1801
+      ]
+    },
+    {
+      "id": 263884796,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 122.99609800000007,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 88,
+      "y": 35,
+      "tags": [
+        401,
+        201,
+        1208,
+        1801
+      ]
+    },
+    {
+      "id": 263884778,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "2H",
+      "seconds": 124.5185620000002,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": [
+        1208,
+        1801
+      ]
+    },
+    {
+      "id": 263884797,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "2H",
+      "seconds": 150.4069260000001,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 100,
+      "y": 97,
+      "tags": [
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263884787,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 152.40011499999991,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 9,
+      "y": 59,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884793,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 152.53459199999998,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 9,
+      "y": 62,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884891,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 152.53459199999998,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 91,
+      "y": 38,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884795,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 152.7053179999998,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 11,
+      "y": 64,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884889,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 152.7053179999998,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 89,
+      "y": 36,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884790,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 155.01360699999987,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 4,
+      "y": 33,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884804,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 155.55790399999978,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 95,
+      "y": 72,
+      "tags": []
+    },
+    {
+      "id": 263884798,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 185.18120399999998,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884799,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 189.10430899999983,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 59,
+      "y": 62,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884807,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 196.2782040000002,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 39,
+      "y": 90,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884814,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 202.41023300000006,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 33,
+      "y": 72,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884808,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 208.98359200000004,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 24,
+      "y": 43,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884819,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 215.28324299999986,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 35,
+      "y": 86,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884820,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 226.1192900000001,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 25,
+      "y": 95,
+      "tags": []
+    },
+    {
+      "id": 263884826,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 227.3898589999999,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 75,
+      "y": 11,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884828,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 230.49467800000002,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 90,
+      "y": 30,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884821,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 231.7809259999999,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 10,
+      "y": 71,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884829,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 234.4939370000002,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 15,
+      "y": 87,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884830,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 242.39997200000016,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 58,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884832,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 248.46664599999986,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 74,
+      "y": 77,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884831,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 249.52501299999994,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 11,
+      "y": 28,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884834,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "2H",
+      "seconds": 272.5871750000001,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263884833,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 273.59845399999995,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 4,
+      "y": 36,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884837,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 274.5565510000001,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 74,
+      "y": 55,
+      "tags": [
+        402,
+        1212,
+        1802
+      ]
+    },
+    {
+      "id": 263884838,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 298.4584140000002,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263884840,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 302.39758200000006,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 61,
+      "y": 78,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884836,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 303.8020160000001,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 62,
+      "y": 67,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884941,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 303.8020160000001,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 38,
+      "y": 33,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884841,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 304.8109129999998,
+      "team_id": 4418,
+      "player_id": 31528,
+      "x": 50,
+      "y": 63,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884845,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 317.1287189999998,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 61,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884846,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 320.1689510000001,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 58,
+      "y": 74,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884844,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 322.25237800000014,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 11,
+      "y": 33,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263884848,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 330.39366999999993,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 75,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884867,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 384.3927060000001,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 9,
+      "y": 69,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884878,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 393.5581619999998,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 76,
+      "y": 96,
+      "tags": [
+        1901,
+        1801
+      ]
+    },
+    {
+      "id": 263884886,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 396.11834499999986,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 94,
+      "y": 73,
+      "tags": [
+        1901,
+        402,
+        201,
+        1202,
+        1801
+      ]
+    },
+    {
+      "id": 263884885,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "2H",
+      "seconds": 397.1753100000001,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        1202,
+        1801
+      ]
+    },
+    {
+      "id": 263884890,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 407.7196749999998,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 43,
+      "y": 72,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884907,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 494.4816039999996,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 70,
+      "y": 17,
+      "tags": [
+        402,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885661,
+      "type_id": 6,
+      "type_name": "Offside",
+      "detail": "",
+      "period": "2H",
+      "seconds": 497.23533399999997,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 95,
+      "y": 47,
+      "tags": []
+    },
+    {
+      "id": 263884912,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 556.7392970000001,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 8,
+      "y": 57,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884914,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 559.080215,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 30,
+      "y": 27,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263884952,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 559.1321630000002,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 67,
+      "y": 80,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884916,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 560.333772,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 25,
+      "y": 18,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884953,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 563.39444,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 54,
+      "y": 74,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263884920,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 568.4478589999999,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 29,
+      "y": 32,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884919,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 569.3096889999997,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 67,
+      "y": 56,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885030,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 569.3096889999997,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 33,
+      "y": 44,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263884958,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 570.043662,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 71,
+      "y": 65,
+      "tags": []
+    },
+    {
+      "id": 263884964,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 576.6047660000004,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 86,
+      "y": 29,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884927,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 584.0341010000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 22,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884966,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 587.5225950000004,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 90,
+      "y": 9,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263884932,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 597.3625169999996,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 20,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884933,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 600.3884580000004,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 29,
+      "y": 79,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884980,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 632.7336210000003,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 29,
+      "y": 38,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884951,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 639.1699470000003,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 36,
+      "y": 75,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884992,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 665.1445059999996,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 57,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884993,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 666.7867269999997,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 71,
+      "y": 8,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884957,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 667.8668799999996,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 22,
+      "y": 83,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263884963,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 676.0700029999998,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 37,
+      "y": 50,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263884977,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 711.97858,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 42,
+      "y": 60,
+      "tags": []
+    },
+    {
+      "id": 263884986,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 718.1340039999995,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 62,
+      "y": 28,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884989,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 725.4321950000003,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 81,
+      "y": 10,
+      "tags": [
+        402,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885007,
+      "type_id": 4,
+      "type_name": "Goalkeeper leaving line",
+      "detail": "Goalkeeper leaving line",
+      "period": "2H",
+      "seconds": 728.122222,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885010,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 739.7365719999998,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 11,
+      "y": 30,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263884990,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 742.7024709999996,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 66,
+      "y": 49,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885667,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 742.7024709999996,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 34,
+      "y": 51,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263884991,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 744.4039919999996,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 65,
+      "y": 45,
+      "tags": []
+    },
+    {
+      "id": 263884994,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 748.193021,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 37,
+      "y": 63,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885003,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 759.5278719999997,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 62,
+      "y": 36,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885005,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 766.2439199999999,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 95,
+      "y": 24,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885015,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 792.3124669999997,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 14,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885008,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 792.8325670000004,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 21,
+      "y": 11,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885138,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 792.8325670000004,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 79,
+      "y": 89,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885009,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 793.2197990000004,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 28,
+      "y": 7,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885137,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 793.2197990000004,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 72,
+      "y": 93,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885016,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 794.4498210000002,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 27,
+      "y": 8,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885018,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 795.3283490000003,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 23,
+      "y": 15,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885019,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 796.5021269999997,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 38,
+      "y": 12,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885020,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 798.7214590000003,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 31,
+      "y": 27,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885017,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 808.7015860000001,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 7,
+      "y": 28,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885025,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 812.5281290000003,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 82,
+      "y": 54,
+      "tags": [
+        402,
+        2101,
+        201,
+        1802
+      ]
+    },
+    {
+      "id": 263885021,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 813.7489880000003,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 8,
+      "y": 52,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885027,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 816.1469980000002,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 85,
+      "y": 45,
+      "tags": [
+        101,
+        401,
+        201,
+        1204,
+        1801
+      ]
+    },
+    {
+      "id": 263885026,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Save attempt",
+      "period": "2H",
+      "seconds": 816.298573,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        101,
+        1204,
+        1802
+      ]
+    },
+    {
+      "id": 263885049,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 939.2813729999998,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 55,
+      "y": 29,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885051,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 943.6659790000003,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 83,
+      "y": 9,
+      "tags": [
+        401,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263885723,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 945.0124649999998,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 94,
+      "y": 51,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885724,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 945.0124649999998,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 6,
+      "y": 49,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885053,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 947.0083690000001,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 91,
+      "y": 32,
+      "tags": [
+        401,
+        1210,
+        1802
+      ]
+    },
+    {
+      "id": 263885050,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 948.4519300000002,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 8,
+      "y": 42,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885056,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Corner",
+      "period": "2H",
+      "seconds": 983.7282939999996,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885054,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 985.0560450000003,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 5,
+      "y": 41,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885055,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 986.3536999999997,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 16,
+      "y": 14,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885061,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1008.3538559999997,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 78,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885066,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1012.5753590000004,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 82,
+      "y": 95,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885062,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1015.7820469999997,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 6,
+      "y": 10,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885063,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1017.6459619999996,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 11,
+      "y": 15,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885076,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1017.8233980000005,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 90,
+      "y": 79,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885183,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1017.8233980000005,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 10,
+      "y": 21,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885073,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1022.0271650000004,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 37,
+      "y": 6,
+      "tags": []
+    },
+    {
+      "id": 263885071,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1025.446661,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 40,
+      "y": 97,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885078,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1033.0550679999997,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 54,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885095,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1061.508777,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 74,
+      "y": 33,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885096,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1067.6958379999996,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 81,
+      "y": 88,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885079,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1068.693668,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 11,
+      "y": 35,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885092,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1070.6518960000003,
+      "team_id": 4418,
+      "player_id": 25437,
+      "x": 27,
+      "y": 29,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885202,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1070.6518960000003,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 73,
+      "y": 71,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885103,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1081.3291799999997,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 67,
+      "y": 59,
+      "tags": []
+    },
+    {
+      "id": 263885114,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1102.2812560000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 74,
+      "y": 76,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885094,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1104.4615359999998,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 11,
+      "y": 72,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885143,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 1132.396737,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 77,
+      "y": 25,
+      "tags": [
+        402,
+        2101,
+        1802
+      ]
+    },
+    {
+      "id": 263885101,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1133.8804819999996,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 22,
+      "y": 70,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885104,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1135.9851660000004,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 29,
+      "y": 70,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885109,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1140.1835659999997,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 17,
+      "y": 75,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885164,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1144.803446,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 39,
+      "y": 57,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885113,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1144.857677,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 62,
+      "y": 48,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885720,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1144.857677,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 38,
+      "y": 52,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885133,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 1170.9856950000003,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 54,
+      "y": 6,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885135,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 1177.0585709999996,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 75,
+      "y": 56,
+      "tags": [
+        101,
+        402,
+        201,
+        1205,
+        1801
+      ]
+    },
+    {
+      "id": 263885662,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Save attempt",
+      "period": "2H",
+      "seconds": 1179.0469400000002,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        101,
+        1205,
+        1802
+      ]
+    },
+    {
+      "id": 263885184,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 1271.4550410000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 51,
+      "y": 87,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885188,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1286.53499,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 65,
+      "y": 56,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263885148,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1288.1262020000004,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 10,
+      "y": 33,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885149,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1291.0322880000003,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 24,
+      "y": 69,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885150,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1292.2776560000002,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 27,
+      "y": 60,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885158,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1299.032459,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 24,
+      "y": 34,
+      "tags": []
+    },
+    {
+      "id": 263885199,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1314.0244819999998,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 79,
+      "y": 100,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885167,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1317.0866800000003,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 18,
+      "y": 38,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885168,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1318.0101370000002,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 25,
+      "y": 48,
+      "tags": []
+    },
+    {
+      "id": 263885252,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 1349.4478339999996,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 39,
+      "y": 31,
+      "tags": []
+    },
+    {
+      "id": 263885189,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 1368.9619080000002,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 54,
+      "y": 83,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885205,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 1375.318515,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 8,
+      "y": 80,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885206,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1379.4776860000002,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 26,
+      "y": 93,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885208,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 1389.1826689999998,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 92,
+      "y": 53,
+      "tags": [
+        101,
+        402,
+        201,
+        1205,
+        1801
+      ]
+    },
+    {
+      "id": 263885198,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Reflexes",
+      "period": "2H",
+      "seconds": 1393.0351410000003,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": [
+        101,
+        1205,
+        1802
+      ]
+    },
+    {
+      "id": 263885228,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1464.3984529999998,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 66,
+      "y": 27,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885230,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1467.1997190000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 90,
+      "y": 73,
+      "tags": [
+        402,
+        1802
+      ]
+    },
+    {
+      "id": 263885207,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1469.826819,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 8,
+      "y": 77,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885210,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1487.6850880000002,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 13,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885211,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 1489.7643420000004,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 10,
+      "y": 97,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885236,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1494.3901509999996,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 46,
+      "y": 44,
+      "tags": []
+    },
+    {
+      "id": 263885241,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1507.1499839999997,
+      "team_id": 9598,
+      "player_id": 69616,
+      "x": 91,
+      "y": 5,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885229,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 1551.4098130000002,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885231,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1554.991994,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 62,
+      "y": 48,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885248,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1557.203477,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 31,
+      "y": 56,
+      "tags": []
+    },
+    {
+      "id": 263885242,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 1585.5911349999997,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 22,
+      "y": 35,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885243,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1589.0985460000002,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 73,
+      "y": 24,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885313,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1589.0985460000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 27,
+      "y": 76,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885251,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 1592.2287340000003,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 21,
+      "y": 86,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885244,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1595.295889,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 45,
+      "y": 28,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885320,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1595.295889,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 55,
+      "y": 72,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885254,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1685.0423419999997,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 38,
+      "y": 93,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885272,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1702.4907139999996,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 59,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885274,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1703.4473930000004,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 62,
+      "y": 9,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885257,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1703.7651239999996,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 26,
+      "y": 83,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885277,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1705.1791139999996,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 56,
+      "y": 14,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885259,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1708.478395,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 13,
+      "y": 88,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885260,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1713.2864129999998,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 17,
+      "y": 91,
+      "tags": [
+        1401,
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263885285,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 1727.414871,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 13,
+      "y": 41,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885261,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1731.5658160000003,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 28,
+      "y": 45,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885290,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1741.248971,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 44,
+      "y": 82,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885262,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1742.826024,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 73,
+      "y": 78,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885351,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1742.826024,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 27,
+      "y": 22,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885269,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 1753.3071929999996,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 67,
+      "y": 42,
+      "tags": []
+    },
+    {
+      "id": 263885267,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 1757.4986660000004,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 29,
+      "y": 66,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885273,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 1762.6308950000002,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 45,
+      "y": 79,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885280,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1770.1473189999997,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 85,
+      "y": 86,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885298,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1772.0683120000003,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 7,
+      "y": 54,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885292,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1785.0329339999998,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 90,
+      "y": 10,
+      "tags": [
+        401,
+        1802
+      ]
+    },
+    {
+      "id": 263885302,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1785.6048110000002,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 8,
+      "y": 65,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885303,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 1786.3427899999997,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 7,
+      "y": 57,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885308,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1790.930499,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 30,
+      "y": 65,
+      "tags": []
+    },
+    {
+      "id": 263885299,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 1802.2992610000001,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 65,
+      "y": 61,
+      "tags": [
+        402,
+        201,
+        1211,
+        1802
+      ]
+    },
+    {
+      "id": 263885314,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 1832.8603910000002,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885316,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1835.5129989999996,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 62,
+      "y": 76,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885319,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1837.710567,
+      "team_id": 4418,
+      "player_id": 209091,
+      "x": 58,
+      "y": 50,
+      "tags": []
+    },
+    {
+      "id": 263885325,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1845.097111,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 94,
+      "y": 20,
+      "tags": []
+    },
+    {
+      "id": 263885307,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1851.8368369999998,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 14,
+      "y": 93,
+      "tags": []
+    },
+    {
+      "id": 263885329,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1865.899394,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 82,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885310,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 1871.0642440000001,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 22,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885326,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1885.3933749999997,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 37,
+      "y": 42,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885336,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1886.977323,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 35,
+      "y": 26,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885330,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1894.9766289999998,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 44,
+      "y": 70,
+      "tags": []
+    },
+    {
+      "id": 263885339,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1910.3208430000004,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 62,
+      "y": 33,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885342,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1919.320114,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 67,
+      "y": 23,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885344,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 1929.5893100000003,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 76,
+      "y": 68,
+      "tags": [
+        401,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263885349,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1930.484472,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 9,
+      "y": 49,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885418,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 1930.484472,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 91,
+      "y": 51,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885346,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1932.9755779999996,
+      "team_id": 9598,
+      "player_id": 69411,
+      "x": 90,
+      "y": 29,
+      "tags": []
+    },
+    {
+      "id": 263885348,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 1933.996341,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 81,
+      "y": 33,
+      "tags": [
+        401,
+        2101,
+        1802
+      ]
+    },
+    {
+      "id": 263885350,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1937.0373090000003,
+      "team_id": 4418,
+      "player_id": 8200,
+      "x": 10,
+      "y": 64,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885355,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 1964.9224670000003,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885356,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1967.4966020000002,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 61,
+      "y": 78,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885354,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1968.751953,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 33,
+      "y": 25,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885358,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 1971.1236849999996,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 32,
+      "y": 71,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885357,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1972.6885709999997,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 32,
+      "y": 28,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885365,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 1985.0594119999996,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 43,
+      "y": 72,
+      "tags": []
+    },
+    {
+      "id": 263885370,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 1992.772344,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 60,
+      "y": 72,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885375,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2002.0316190000003,
+      "team_id": 9598,
+      "player_id": 105361,
+      "x": 94,
+      "y": 4,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885372,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 2005.6521579999999,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 8,
+      "y": 83,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885374,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2008.86708,
+      "team_id": 4418,
+      "player_id": 26010,
+      "x": 34,
+      "y": 92,
+      "tags": []
+    },
+    {
+      "id": 263885388,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 2028.8793079999996,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 60,
+      "y": 56,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885376,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 2030.3312100000003,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 13,
+      "y": 63,
+      "tags": [
+        1901,
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885379,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2032.5130980000004,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 29,
+      "y": 93,
+      "tags": [
+        1901,
+        1801
+      ]
+    },
+    {
+      "id": 263885387,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2041.383874,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 89,
+      "y": 74,
+      "tags": [
+        1901
+      ]
+    },
+    {
+      "id": 263885396,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2046.7917799999996,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 33,
+      "y": 7,
+      "tags": []
+    },
+    {
+      "id": 263885414,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 2101.7186199999996,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 75,
+      "y": 80,
+      "tags": [
+        402,
+        1802
+      ]
+    },
+    {
+      "id": 263885401,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2102.2513799999997,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 13,
+      "y": 36,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885404,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 2103.3643359999996,
+      "team_id": 4418,
+      "player_id": 25397,
+      "x": 11,
+      "y": 47,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885417,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Smart pass",
+      "period": "2H",
+      "seconds": 2115.06095,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 62,
+      "y": 19,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263885407,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 2116.867548,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 24,
+      "y": 89,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885436,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 2177.8636479999996,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 70,
+      "y": 77,
+      "tags": [
+        402,
+        1801
+      ]
+    },
+    {
+      "id": 263885438,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2180.365538,
+      "team_id": 9598,
+      "player_id": 14943,
+      "x": 86,
+      "y": 44,
+      "tags": []
+    },
+    {
+      "id": 263885428,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 2181.3425850000003,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 11,
+      "y": 64,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885429,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2182.77556,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 38,
+      "y": 63,
+      "tags": []
+    },
+    {
+      "id": 263885445,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 2198.7671410000003,
+      "team_id": 9598,
+      "player_id": 69411,
+      "x": 75,
+      "y": 44,
+      "tags": [
+        901,
+        1802
+      ]
+    },
+    {
+      "id": 263885432,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 2231.801979,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885433,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 2236.138196,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 54,
+      "y": 59,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885456,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2246.8464430000004,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 63,
+      "y": 11,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885425,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2251.0976629999996,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 34,
+      "y": 91,
+      "tags": []
+    },
+    {
+      "id": 263885461,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "2H",
+      "seconds": 2293.676764,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 66,
+      "y": 11,
+      "tags": [
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885443,
+      "type_id": 4,
+      "type_name": "Goalkeeper leaving line",
+      "detail": "Goalkeeper leaving line",
+      "period": "2H",
+      "seconds": 2296.1534540000002,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885446,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 2303.766839,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 8,
+      "y": 62,
+      "tags": [
+        1001,
+        1802
+      ]
+    },
+    {
+      "id": 263885464,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 2331.579954,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 65,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885451,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 2348.941208,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 25,
+      "y": 100,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885453,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 2350.302917,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 33,
+      "y": 88,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885483,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 2385.346807,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 73,
+      "y": 13,
+      "tags": [
+        402,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885460,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 2386.606041,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 10,
+      "y": 63,
+      "tags": [
+        1401,
+        1801
+      ]
+    },
+    {
+      "id": 263885435,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2389.029544,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 30,
+      "y": 66,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885490,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2389.029544,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 70,
+      "y": 34,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885484,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 2389.860132,
+      "team_id": 9598,
+      "player_id": 25393,
+      "x": 69,
+      "y": 32,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885463,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 2425.82265,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885447,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2428.879333,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 65,
+      "y": 89,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885502,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2428.879333,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 35,
+      "y": 11,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885469,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2433.829336,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 79,
+      "y": 96,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885500,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2437.8352729999997,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 40,
+      "y": 22,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885717,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2448.7496090000004,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 41,
+      "y": 4,
+      "tags": []
+    },
+    {
+      "id": 263885477,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 2480.045953,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 67,
+      "y": 96,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885459,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2481.534004,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 81,
+      "y": 93,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885710,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2481.534004,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 19,
+      "y": 7,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885512,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2483.410226,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 20,
+      "y": 8,
+      "tags": []
+    },
+    {
+      "id": 263885485,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 2487.4433040000004,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 78,
+      "y": 76,
+      "tags": [
+        401,
+        201,
+        1204,
+        1801
+      ]
+    },
+    {
+      "id": 263885515,
+      "type_id": 9,
+      "type_name": "Save attempt",
+      "detail": "Save attempt",
+      "period": "2H",
+      "seconds": 2488.8941649999997,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": [
+        1204,
+        1801
+      ]
+    },
+    {
+      "id": 263885516,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "2H",
+      "seconds": 2491.901116,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 5,
+      "y": 63,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885519,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2492.327104,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 16,
+      "y": 63,
+      "tags": []
+    },
+    {
+      "id": 263885537,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 2525.591233,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 75,
+      "y": 5,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885492,
+      "type_id": 4,
+      "type_name": "Goalkeeper leaving line",
+      "detail": "Goalkeeper leaving line",
+      "period": "2H",
+      "seconds": 2527.954756,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885494,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 2543.266251,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 13,
+      "y": 41,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885539,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "2H",
+      "seconds": 2549.812715,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 12,
+      "y": 32,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885557,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2559.469061,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 41,
+      "y": 31,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885575,
+      "type_id": 10,
+      "type_name": "Shot",
+      "detail": "Shot",
+      "period": "2H",
+      "seconds": 2589.084194,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 70,
+      "y": 29,
+      "tags": [
+        402,
+        201,
+        1216,
+        1802
+      ]
+    },
+    {
+      "id": 263885506,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 2618.5118110000003,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885501,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2622.5972920000004,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 63,
+      "y": 75,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885553,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2622.5972920000004,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 37,
+      "y": 25,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885507,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 2624.6834179999996,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 60,
+      "y": 90,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885590,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 2644.2420270000002,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 34,
+      "y": 14,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885514,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Head pass",
+      "period": "2H",
+      "seconds": 2646.7907539999997,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 45,
+      "y": 27,
+      "tags": [
+        1401,
+        1802
+      ]
+    },
+    {
+      "id": 263885592,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2651.8571949999996,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 29,
+      "y": 94,
+      "tags": []
+    },
+    {
+      "id": 263885599,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2657.306756,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 44,
+      "y": 55,
+      "tags": []
+    },
+    {
+      "id": 263885579,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2665.1890750000002,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 60,
+      "y": 39,
+      "tags": []
+    },
+    {
+      "id": 263885522,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 2686.409764,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 44,
+      "y": 58,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885602,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 2698.4744090000004,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 100,
+      "y": 100,
+      "tags": []
+    },
+    {
+      "id": 263885606,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2707.512049,
+      "team_id": 9598,
+      "player_id": 69411,
+      "x": 67,
+      "y": 77,
+      "tags": [
+        1302
+      ]
+    },
+    {
+      "id": 263885597,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2718.301329,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 46,
+      "y": 93,
+      "tags": []
+    },
+    {
+      "id": 263885538,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free Kick",
+      "period": "2H",
+      "seconds": 2735.1988460000002,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 56,
+      "y": 6,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885540,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 2749.341695,
+      "team_id": 4418,
+      "player_id": 279545,
+      "x": 58,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885614,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2757.488896,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 29,
+      "y": 45,
+      "tags": []
+    },
+    {
+      "id": 263885617,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2762.3880069999996,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 38,
+      "y": 26,
+      "tags": []
+    },
+    {
+      "id": 263885545,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2767.254795,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 51,
+      "y": 64,
+      "tags": [
+        1901,
+        1401
+      ]
+    },
+    {
+      "id": 263885621,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "2H",
+      "seconds": 2779.5972140000003,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 5,
+      "y": 26,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885624,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2784.011896,
+      "team_id": 9598,
+      "player_id": 8287,
+      "x": 40,
+      "y": 72,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885559,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2791.440874,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 46,
+      "y": 6,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885631,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2798.2652070000004,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 19,
+      "y": 94,
+      "tags": [
+        1702
+      ]
+    },
+    {
+      "id": 263885570,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Free kick cross",
+      "period": "2H",
+      "seconds": 2850.4918669999997,
+      "team_id": 4418,
+      "player_id": 353833,
+      "x": 82,
+      "y": 4,
+      "tags": [
+        302,
+        801,
+        1801
+      ]
+    },
+    {
+      "id": 263885573,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2852.3804179999997,
+      "team_id": 4418,
+      "player_id": 7936,
+      "x": 90,
+      "y": 62,
+      "tags": [
+        201,
+        1302
+      ]
+    },
+    {
+      "id": 263885629,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Hand pass",
+      "period": "2H",
+      "seconds": 2859.4816170000004,
+      "team_id": 9598,
+      "player_id": 135747,
+      "x": 10,
+      "y": 70,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885633,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 2864.416988,
+      "team_id": 9598,
+      "player_id": 69409,
+      "x": 24,
+      "y": 89,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885577,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2868.4104230000003,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 34,
+      "y": 62,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885637,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2868.4104230000003,
+      "team_id": 9598,
+      "player_id": 69411,
+      "x": 66,
+      "y": 38,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885634,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2870.3815969999996,
+      "team_id": 9598,
+      "player_id": 3476,
+      "x": 56,
+      "y": 31,
+      "tags": [
+        1401
+      ]
+    },
+    {
+      "id": 263885589,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2873.217589,
+      "team_id": 4418,
+      "player_id": 3682,
+      "x": 31,
+      "y": 55,
+      "tags": []
+    },
+    {
+      "id": 263885638,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Acceleration",
+      "period": "2H",
+      "seconds": 2883.1700060000003,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 39,
+      "y": 25,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885593,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 2891.611486,
+      "team_id": 4418,
+      "player_id": 340646,
+      "x": 19,
+      "y": 98,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885591,
+      "type_id": 2,
+      "type_name": "Foul",
+      "detail": "Foul",
+      "period": "2H",
+      "seconds": 2906.7517470000003,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 32,
+      "y": 81,
+      "tags": []
+    },
+    {
+      "id": 263885605,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Goal kick",
+      "period": "2H",
+      "seconds": 2955.453225,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885694,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2957.22436,
+      "team_id": 4418,
+      "player_id": 28115,
+      "x": 56,
+      "y": 89,
+      "tags": [
+        703,
+        1801
+      ]
+    },
+    {
+      "id": 263885695,
+      "type_id": 1,
+      "type_name": "Duel",
+      "detail": "Air duel",
+      "period": "2H",
+      "seconds": 2957.22436,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 44,
+      "y": 11,
+      "tags": [
+        701,
+        1802
+      ]
+    },
+    {
+      "id": 263885649,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2960.803153,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 27,
+      "y": 18,
+      "tags": []
+    },
+    {
+      "id": 263885650,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "High pass",
+      "period": "2H",
+      "seconds": 2964.7157150000003,
+      "team_id": 9598,
+      "player_id": 69396,
+      "x": 35,
+      "y": 22,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885609,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Clearance",
+      "period": "2H",
+      "seconds": 2967.926784,
+      "team_id": 4418,
+      "player_id": 3309,
+      "x": 26,
+      "y": 77,
+      "tags": [
+        1802
+      ]
+    },
+    {
+      "id": 263885651,
+      "type_id": 3,
+      "type_name": "Free Kick",
+      "detail": "Throw in",
+      "period": "2H",
+      "seconds": 2972.985039,
+      "team_id": 9598,
+      "player_id": 69968,
+      "x": 35,
+      "y": 0,
+      "tags": [
+        1801
+      ]
+    },
+    {
+      "id": 263885653,
+      "type_id": 7,
+      "type_name": "Others on the ball",
+      "detail": "Touch",
+      "period": "2H",
+      "seconds": 2979.084611,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 64,
+      "y": 6,
+      "tags": []
+    },
+    {
+      "id": 263885654,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Cross",
+      "period": "2H",
+      "seconds": 2983.448628,
+      "team_id": 9598,
+      "player_id": 14812,
+      "x": 82,
+      "y": 2,
+      "tags": [
+        401,
+        801,
+        1802
+      ]
+    },
+    {
+      "id": 263885613,
+      "type_id": 4,
+      "type_name": "Goalkeeper leaving line",
+      "detail": "Goalkeeper leaving line",
+      "period": "2H",
+      "seconds": 2985.869275,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 0,
+      "y": 0,
+      "tags": []
+    },
+    {
+      "id": 263885618,
+      "type_id": 8,
+      "type_name": "Pass",
+      "detail": "Launch",
+      "period": "2H",
+      "seconds": 3002.148765,
+      "team_id": 4418,
+      "player_id": 25381,
+      "x": 14,
+      "y": 43,
+      "tags": [
+        1802
+      ]
+    }
+  ]
+}

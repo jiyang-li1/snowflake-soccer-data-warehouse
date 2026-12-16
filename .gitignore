@@ -1,0 +1,26 @@
+# Local Snowflake configuration and credentials
+.snowflake/
+.snowsql/
+connections.toml
+config.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+
+# Keep the three attributed Wyscout examples. Rebuild the large batches locally.
+/data/*
+!/data/sample/
+!/data/sample/*.json
+/Documentation.docx
+*.json.gz
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+.venv/
